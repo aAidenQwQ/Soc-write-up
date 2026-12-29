@@ -47,12 +47,14 @@ The report closes it as a false positive at the alert layer and specifies the tu
 [Open report](SOC-Case03-C2-Alert-False-Positive-Triage.pdf)
 ### 04 · From a Malicious Document to Local Administrator
 *Initial access → C2 → credential theft → privilege escalation → persistence*
+
 `free_magicules.doc` triggered the MSDT handler with an encoded PowerShell parameter
 (CVE-2022-30190, Follina). That pulled a Nim-compiled downloader, which beaconed to a
 base64-encoded HTTP C2, returned the contents of a local script holding credentials, and fetched
 Chisel. WinRM, then PrintSpoofer, then two new accounts and two auto-start services.
 True positive, critical.
 [Open report](SOC-Case04-Malicious-Document-to-Local-Administrator.pdf)
+
 ---
 ## Skills, and where they are evidenced
 | Domain | What I actually did | Case |
