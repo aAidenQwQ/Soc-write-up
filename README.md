@@ -82,12 +82,11 @@ True positive, critical.
 - **Environment:** TryHackMe rooms and local VMs. No employer, client or third-party data appears in any report.
 - **Timeline:** each report's investigation window is my working session; the period the log data itself covers is stated separately.
 - **Redaction:** indicators are defanged (`hxxp`, `[.]`); passwords and account identifiers that matter are redacted.
-- **Authoring:** all analysis and conclusions are mine. The only AI assistance used was troubleshooting a Python environment issue in Case 01, recorded in that report's Appendix B.
-Reports are PDFs and open directly in GitHub's viewer.
+- **Authoring:** all analysis and conclusions are mine. AI was used for drafting/editing . All evidence checks, analysis and conclusions are mine.
 ---
 ## Currently working on
 - One Sigma rule per case, mapped to the technique it detects
-- Next write-ups: phishing email triage, Sysmon process-tree hunting, M365 sign-in investigation
+- CompTIA Security+
 ---
 ## Contact
 Open to SOC Analyst and security operations roles in Hong Kong.
