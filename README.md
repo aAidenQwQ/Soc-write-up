@@ -16,8 +16,10 @@ evidence showed, how I reached a verdict, and what I would change in the detecti
 <sub> Case 03 is a false positive: no adversary behaviour occurred, so nothing is attributed to an
 actor. These are the rule's ATT&CK tags *under evaluation* — the report tests whether the telemetry
 justifies them, and finds that it does while the rule's specificity does not.</sub>
-**Where to start:** Case 04 for the widest chain, Case 01 for the deepest pivot, Case 03 for
-false-positive triage and rule tuning.
+
+**Where to start:** 
+Case 04 for the widest chain, Case 01 for the deepest pivot, 
+Case 03 forfalse-positive triage and rule tuning.
 ---
 ## The cases
 ### 01 · SMB Exfiltration & DPAPI Credential Recovery
