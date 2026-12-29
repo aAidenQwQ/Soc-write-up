@@ -2,8 +2,14 @@
 Blue-team write-ups from hands-on detection, triage and forensic work.
 Each of the four cases below is a complete incident report: what was observed, what the
 evidence showed, how I reached a verdict, and what I would change in the detection.
-**Target roles:** SOC Analyst (L1/L2) · Security Operations · Incident Response
-**Location:** Hong Kong · **Email:** [icesk538@gmail.com](mailto:icesk538@gmail.com)
+**Hong Kong-based SOC L1 candidate** · Available immediately for 24/7 rotating shifts
+
+**Certifications:** CompTIA Security+ (in progress); TryHackMe SOC Level 1 (completed)
+**Languages:** Cantonese (native) · Mandarin (fluent) · English (high-intermediate)
+**Target roles:** SOC Analyst L1 · Security Operations Analyst · MSSP SOC Analyst · Incident Response
+**Location:** Hong Kong (primary) · Taiwan / Macau (open to relocation) · 
+
+**Email:** [icesk538@gmail.com](mailto:icesk538@gmail.com)
 ---
 ## At a glance
 | # | Case | Verdict | Severity | Core skills | ATT&CK |
