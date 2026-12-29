@@ -13,7 +13,7 @@ evidence showed, how I reached a verdict, and what I would change in the detecti
 | 03 | [C2 Alert Triage: bitsadmin, Pastebin and a Benign Artifact](SOC-Case03-C2-Alert-False-Positive-Triage.pdf) | False positive | Informational | Kibana/Elastic, HTTP log analysis, rule tuning | T1197 · T1105 † |
 | 04 | [From a Malicious Document to Local Administrator](SOC-Case04-Malicious-Document-to-Local-Administrator.pdf) | True positive | Critical | EvtxECmd, Brim, CyberChef, WinRM, PrintSpoofer | T1204.002 · T1203 · T1059.001 · T1547.001 · T1543.003 |
 
-<sub>† Case 03 is a false positive: no adversary behaviour occurred, so nothing is attributed to an
+<sub> Case 03 is a false positive: no adversary behaviour occurred, so nothing is attributed to an
 actor. These are the rule's ATT&CK tags *under evaluation* — the report tests whether the telemetry
 justifies them, and finds that it does while the rule's specificity does not.</sub>
 **Where to start:** Case 04 for the widest chain, Case 01 for the deepest pivot, Case 03 for
