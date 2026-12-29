@@ -85,7 +85,6 @@ True positive, critical.
 - **Authoring:** all analysis and conclusions are mine. AI was used for drafting/editing . All evidence checks, analysis and conclusions are mine.
 ---
 ## Currently working on
-- One Sigma rule per case, mapped to the technique it detects
 - CompTIA Security+
 ---
 ## Contact
