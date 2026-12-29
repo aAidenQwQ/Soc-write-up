@@ -18,8 +18,10 @@ actor. These are the rule's ATT&CK tags *under evaluation* — the report tests 
 justifies them, and finds that it does while the rule's specificity does not.</sub>
 
 **Where to start:** 
+
 Case 04 for the widest chain, Case 01 for the deepest pivot, 
 Case 03 forfalse-positive triage and rule tuning.
+
 ---
 ## The cases
 ### 01 · SMB Exfiltration & DPAPI Credential Recovery
