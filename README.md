@@ -8,7 +8,7 @@ evidence showed, how I reached a verdict, and what I would change in the detecti
 
 **Languages:** Cantonese (native) · Mandarin (fluent) · English (high-intermediate) 
 
-**Target roles:** SOC Analyst L1 · Security Operations Analyst · MSSP SOC Analyst · Incident Response 
+**Target roles:** SOC Analyst L1 · Security Operations Analyst · MSSP SOC Analyst 
 
 **Location:** Hong Kong (primary) · Taiwan / Macau (open to relocation) ·  
 
