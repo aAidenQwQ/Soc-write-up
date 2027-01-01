@@ -1,7 +1,6 @@
 # SOC Analyst Portfolio — Aiden Chau
 Blue-team write-ups from hands-on detection, triage and forensic work.
-Each of the four cases below is a complete incident report: what was observed, what the
-evidence showed, how I reached a verdict, and what I would change in the detection.
+Each case is a full **lab-based** investigation write-up: what was observed, what the evidence showed, how I reached a verdict, and what I would change in the detection.
 **Hong Kong-based SOC L1 candidate** · **Available immediately for 24/7 rotating shifts**
 
 **Certifications:** CompTIA Security+ (in progress); TryHackMe SOC Level 1 (completed) 
@@ -82,7 +81,7 @@ True positive, critical.
 - **Environment:** TryHackMe rooms and local VMs. No employer, client or third-party data appears in any report.
 - **Timeline:** each report's investigation window is my working session; the period the log data itself covers is stated separately.
 - **Redaction:** indicators are defanged (`hxxp`, `[.]`); passwords and account identifiers that matter are redacted.
-- **Authoring:**  AI was used for drafting/editing . All evidence checks, analysis and conclusions are mine.
+- **Authoring:**  AI was used for drafting/editing. All evidence checks, analysis and conclusions are mine.
 ---
 ## Currently working on
 - CompTIA Security+
