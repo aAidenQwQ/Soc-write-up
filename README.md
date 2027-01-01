@@ -82,7 +82,7 @@ True positive, critical.
 - **Environment:** TryHackMe rooms and local VMs. No employer, client or third-party data appears in any report.
 - **Timeline:** each report's investigation window is my working session; the period the log data itself covers is stated separately.
 - **Redaction:** indicators are defanged (`hxxp`, `[.]`); passwords and account identifiers that matter are redacted.
-- **Authoring:** all analysis and conclusions are mine. AI was used for drafting/editing . All evidence checks, analysis and conclusions are mine.
+- **Authoring:**  AI was used for drafting/editing . All evidence checks, analysis and conclusions are mine.
 ---
 ## Currently working on
 - CompTIA Security+
