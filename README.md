@@ -1,6 +1,8 @@
 # SOC Analyst Portfolio — Aiden Chau
 Blue-team write-ups from hands-on detection, triage and forensic work.
+
 Each case is a full **lab-based** investigation write-up: what was observed, what the evidence showed, how I reached a verdict, and what I would change in the detection.
+
 **Hong Kong-based SOC L1 candidate** · **Available immediately for 24/7 rotating shifts**
 
 **Certifications:** CompTIA Security+ (in progress); TryHackMe SOC Level 1 (completed) 
